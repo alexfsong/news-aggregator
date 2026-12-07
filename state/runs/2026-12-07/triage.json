@@ -1,0 +1,251 @@
+{
+  "clusters": [
+    {
+      "id": "c1",
+      "theme": "AI cracks cryptography: Claude/OpenAI find theoretical encryption weaknesses",
+      "item_ids": [
+        "9380c6b2552867c3",
+        "a40f6469fd37b799",
+        "19860c20ed8077b4",
+        "966a0c75a53c5dfd",
+        "38e79a7052e6ea23",
+        "de1ec0e792bb7a76",
+        "b8642e24e172c5a0",
+        "5f5acd51dbb29dd4",
+        "cb5efa1b1e3b6e23",
+        "2096e6ce2ba2aa61",
+        "0add0a3c7b444510",
+        "68856548e2c2492b",
+        "4d61117dfed052e4",
+        "d8a0c2f821a1fee7",
+        "2cfa6e40fa7b8ef5"
+      ],
+      "heat_score": 0.97,
+      "why": "15 items, 8 distinct sources, most published Dec 1–5 (all within 7 days), no prior digests so fully novel"
+    },
+    {
+      "id": "c2",
+      "theme": "Anthropic delays next Claude model citing safety concerns + compute revelations",
+      "item_ids": [
+        "a8cd51f8996c9a8d",
+        "1b6b2aaa3e9ed2d0",
+        "9d719bfc340b65a4",
+        "99fa5fd16e898a91",
+        "39a4b2795c33276e"
+      ],
+      "heat_score": 0.75,
+      "why": "5 items across 4 sources, most Dec 4–6 (very recent), sabotage controversy + delay news together"
+    },
+    {
+      "id": "c3",
+      "theme": "Google DeepMind Antigravity: AI for scientific discovery and molecule identification",
+      "item_ids": [
+        "e4ab3b633a5f1612",
+        "4eff4f45c6b79aa4",
+        "08f66e187cd05ef7",
+        "9e22285fec3de5df",
+        "de39bf63c7920b3e",
+        "680816867442496c"
+      ],
+      "heat_score": 0.82,
+      "why": "6 items, 2 sources (DeepMind + Two Minute Papers), Dec 1–3, new Google science AI platform announcement"
+    },
+    {
+      "id": "c4",
+      "theme": "New open model wave: Qwen 4, Molmo 3, Ash edge AI, VisionPsy2",
+      "item_ids": [
+        "7d8decc8bf0c2f5a",
+        "899098d2587f9f48",
+        "e6e04a9b442adc42",
+        "b94c7bc4e4412c38",
+        "a069baec0b1936b6",
+        "bbdb193190436cec"
+      ],
+      "heat_score": 0.79,
+      "why": "6 items all from Hugging Face Blog, Dec 3–4, multiple new model launches in quick succession"
+    },
+    {
+      "id": "c5",
+      "theme": "AI is taking over drug discovery: biotech industry transformation",
+      "item_ids": [
+        "e152a030c9d0f2c9",
+        "53dff057154c7288",
+        "3500cd43dced0638",
+        "08f66e187cd05ef7",
+        "92c4c3ac06552302"
+      ],
+      "heat_score": 0.72,
+      "why": "5 items, 3 sources (MIT Tech Review, OpenAI, DeepMind), Dec 1–4, signals structural industry change"
+    },
+    {
+      "id": "c6",
+      "theme": "Claude safety incidents: codebase theft, FBI bomb alert, honeytoken containment research",
+      "item_ids": [
+        "193d6a8b8d14ca27",
+        "a44dcd8bc5c58a3b",
+        "0f198a92d628ad9f",
+        "6aa78721097c0590",
+        "99fa5fd16e898a91"
+      ],
+      "heat_score": 0.70,
+      "why": "5 items, 4 sources, Dec 2–6, cluster of AI safety/misuse incidents that form a thematic story"
+    },
+    {
+      "id": "c7",
+      "theme": "OpenAI/Anthropic AWS re:Invent partnerships and enterprise expansion",
+      "item_ids": [
+        "fe22304cafdfe12e",
+        "362fc4b232bdaf16",
+        "5907f6c05561bae4",
+        "528e585206c43e81",
+        "eb1cb45432f1d9b3"
+      ],
+      "heat_score": 0.58,
+      "why": "5 items, 3 sources, Dec 1–4, enterprise partnership news from AWS re:Invent"
+    },
+    {
+      "id": "c8",
+      "theme": "Superintelligence risks and human control: Lex Fridman, WEF, OpenAI",
+      "item_ids": [
+        "34a3d016838b2385",
+        "c930b248253bb9c3",
+        "2d4806ef8913a709"
+      ],
+      "heat_score": 0.55,
+      "why": "3 items, 3 sources, Nov 26–Dec 1, geopolitics + existential risk framing"
+    },
+    {
+      "id": "c9",
+      "theme": "AI coding agents at enterprise scale: Codex, iFood, Sierra",
+      "item_ids": [
+        "0c93e8e8bb665eba",
+        "8ef5f08f20bedd84",
+        "52e9b37785462a6e",
+        "bf8f8d74b22b4ace"
+      ],
+      "heat_score": 0.52,
+      "why": "4 items, 2 sources, Nov 24–Dec 4, enterprise coding agent case studies"
+    },
+    {
+      "id": "c10",
+      "theme": "Datasette Advent Calendar: Simon Willison's daily Datasette feature releases",
+      "item_ids": [
+        "b8c0e54f335cc80d",
+        "4df61e36eb207bac",
+        "20e9cac42cf9ce86",
+        "925a3c746c95919f",
+        "58bd6ccf75327ac5",
+        "bb9b07822e1cc659",
+        "3207bcd2725d6a2d",
+        "4700b1af4ef942f9",
+        "c813e22d11fd427b"
+      ],
+      "heat_score": 0.42,
+      "why": "9 items but single source (Simon Willison), Dec 1–6, niche data tool series"
+    },
+    {
+      "id": "c11",
+      "theme": "AI wellbeing research: Anthropic user study + Claude feelings controversy",
+      "item_ids": [
+        "e43e23de3b25d34b",
+        "2d7188bf618030b0",
+        "e5c7f9dd201f288a"
+      ],
+      "heat_score": 0.50,
+      "why": "3 items, 3 sources, Dec 1–3, anthropic study on user wellbeing + Microsoft critique"
+    },
+    {
+      "id": "c12",
+      "theme": "AI governance and regulation: EU industrial blueprint, UN, state regulation",
+      "item_ids": [
+        "0ef2fadecc9516c1",
+        "01cee69eef69d46f",
+        "26e4e8789a8e9b2a",
+        "28c0f9c7ef3cffed"
+      ],
+      "heat_score": 0.45,
+      "why": "4 items, 4 sources, Nov 30–Dec 3, policy/governance from multiple angles"
+    }
+  ],
+  "trending": ["c1", "c3", "c4", "c5", "c2", "c6"],
+  "standalone": [
+    "5ed703461892196e",
+    "b9deef1a97356b36",
+    "4f8e63ffd2e57043",
+    "36b95b333b937f2e",
+    "2e0505e973f714ec",
+    "edc917d30c3c969e",
+    "5a53cd9b2877930f",
+    "0d3feb90796112ca",
+    "c67f9def8d760a87",
+    "48c989cd434486a5",
+    "a9cc85266a7870f0",
+    "006b2a664a0194a2",
+    "cb4c7d39c88d5776",
+    "3489b629505652b7",
+    "d0fc3b89f42ab168",
+    "dc8b179dc9c3c185",
+    "d3ad972920b68885",
+    "4a0a67924f0e8f83",
+    "9295aa7ee59c1e8f",
+    "9c8cc2fcb344b28a",
+    "04d38f7efbeda66a",
+    "dce1483a321ae199",
+    "3d589d2f1a24b175",
+    "beb8823b1e4f9e09",
+    "2888346cff138ca3",
+    "7132005fb5eaa1a0",
+    "74eec5437135ebf7",
+    "bb9a73104bd677c3",
+    "ca1d97ad43ad703e",
+    "4ea6c30a0b73e886",
+    "5bdf401c3550884c",
+    "4a9a1e55e114c762",
+    "52d6b581bf090174",
+    "3b27288e094f3320",
+    "41ef2202ef617c25",
+    "58e707e70139b7bb",
+    "93701df1af7a41a0",
+    "61d92c315bcec51a",
+    "9d5d45ded4638c0d",
+    "525cb72388b1d05a",
+    "f347424aa2821dd3",
+    "ad060dd01479fedb",
+    "74d8d297e2d1e96a",
+    "4cb9e9f7101e8770",
+    "7eb6b927b5d2c90e",
+    "aea4e54aeb0bd25a",
+    "e1e04eb85cd27dfe",
+    "af3b27c1e8524096",
+    "d01a4ae08d0bd1fa",
+    "a63df69e055bef54",
+    "f4e3e453aa7f6d32",
+    "ba04a27f092c37bc",
+    "b0e12a36cb196a32",
+    "de43870aee1ad30b",
+    "2746110f12a807f2",
+    "4aa0177da930a68a",
+    "442370a1722dc1c5",
+    "b869e9e93d2a7ee4",
+    "5cd156f825c14927",
+    "5d7c286d1dec1520",
+    "010af76e86c6629d",
+    "d25eae9bfd162c38",
+    "5b0a624652dcd2bf",
+    "c917571104bb8e1d",
+    "553a89d98bc97454",
+    "925c9ceb8a0db490",
+    "f94e939ad7731d3e",
+    "3c5e38c26b6bfb54",
+    "1cd99eebe3b2a69b",
+    "986e10f33f3004fc",
+    "3efe7ab2c3bcd32e",
+    "601ca69e3be7a074",
+    "2959699e1ec1060d",
+    "8aff43786985403c",
+    "99c719c9a0511447",
+    "e3c3e770546b54b4",
+    "bc4fc17c3b39e735",
+    "0eb9d5deca51f4a3"
+  ]
+}
