@@ -8,3 +8,7 @@ build/
 *.egg-info/
 .uv/
 uv.lock
+
+# agent kit (agent-ops)
+.claude/state/
+.claude/settings.local.json
